@@ -40,8 +40,8 @@ scan QR codes in store, find the nearest branch, and switch between light and da
 ### 1. Get the code and install packages
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/mariamkariem713-maker/Mariam-app.git
+cd Mariam-app
 npm install
 ```
 
